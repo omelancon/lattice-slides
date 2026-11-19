@@ -338,6 +338,8 @@ html:not(.lt-print):not(.lt-preview) .lt-bbv-clickable .lt-bbv-node:not(.lt-gone
 /* an enlarged block keeps outlines a few pixels wide however much it is magnified */
 .lt-bbv-zoom .lt-bbv-node rect{vector-effect:non-scaling-stroke;stroke-width:2.5}
 .lt-bbv-zoom .lt-bbv-node:not(.mk-none) rect{stroke-width:5}
+/* an enlarged block is shown at full strength even when it is greyed off the highlighted path */
+.lt-bbv-zoom .lt-bbv-node.mk-dim{opacity:1}
 .lt-bbv-zoom .lt-bbv-node.st-dead{opacity:1}
 .lt-bbv-zoom .lt-bbv-node.st-dead text{opacity:.55}
 .lt-bbv-after-head{font-style:normal;font-weight:600}
